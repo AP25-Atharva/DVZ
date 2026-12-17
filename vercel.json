@@ -1,0 +1,7 @@
+{
+  "framework": null,
+  "installCommand": "cd training-institute-ui && npm ci",
+  "buildCommand": "cd training-institute-ui && npm run build",
+  "outputDirectory": "training-institute-ui/dist/training-institute-ui/browser",
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+}

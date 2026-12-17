@@ -21,3 +21,5 @@ training-institute-ui/.vscode/
 
 # Project report stays local (not shared on GitHub)
 report/
+.vercel
+.env*
