@@ -140,6 +140,13 @@ As the problem statement specifies, the following are not included: LMS or onlin
 
 ## Data visualisation (DVZ copy)
 
+**Live demo:** https://dvz-mauve.vercel.app/insights
+
+The Vercel deployment is a **read-only static demo**: no backend is deployed, so
+`core/demo-interceptor.ts` answers every API call from a bundled snapshot of the database
+(`core/demo-data.ts`) and refuses writes. Running locally (`ng serve` + Spring Boot) uses the
+real API as before.
+
 This copy adds an **Insights** page (`/insights`, navbar → *Insights*) at
 `training-institute-ui/src/app/pages/insights/`. It loads live data from the API and shows:
 
