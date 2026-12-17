@@ -1,0 +1,23 @@
+# Secrets – never commit the local DB password
+**/application-local.properties
+
+# Build output and dependencies
+training-institute-api/target/
+training-institute-ui/node_modules/
+training-institute-ui/dist/
+training-institute-ui/.angular/
+
+# OS / IDE
+.DS_Store
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+
+# Kept locally only (not pushed): screenshots, images, editor settings
+docs/screenshots/
+docs/*.png
+training-institute-ui/.vscode/
+
+# Project report stays local (not shared on GitHub)
+report/
