@@ -1,5 +1,6 @@
 import { Component, signal } from '@angular/core';
 import { RouterLink, RouterLinkActive } from '@angular/router';
+import { environment } from '../../environments/environment';
 
 @Component({
   selector: 'app-navbar',
@@ -24,6 +25,11 @@ import { RouterLink, RouterLinkActive } from '@angular/router';
                 </a>
               </li>
             }
+            <li class="nav-item">
+              <a class="nav-link" [href]="pythonUrl" (click)="open.set(false)">
+                <i class="bi bi-graph-up-arrow me-1"></i>Python charts
+              </a>
+            </li>
           </ul>
         </div>
       </div>
@@ -32,6 +38,7 @@ import { RouterLink, RouterLinkActive } from '@angular/router';
 })
 export class Navbar {
   readonly open = signal(false);
+  readonly pythonUrl = environment.pythonDashboardUrl;
   readonly links = [
     { path: '/dashboard', label: 'Dashboard', icon: 'bi-speedometer2' },
     { path: '/courses', label: 'Courses', icon: 'bi-journal-bookmark' },

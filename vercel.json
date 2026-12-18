@@ -3,5 +3,20 @@
   "installCommand": "cd training-institute-ui && npm ci",
   "buildCommand": "cd training-institute-ui && npm run build",
   "outputDirectory": "training-institute-ui/dist/training-institute-ui/browser",
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+  "rewrites": [
+    {
+      "source": "/python(/.*)?",
+      "destination": "/api/python"
+    },
+    {
+      "source": "/((?!api/).*)",
+      "destination": "/index.html"
+    }
+  ],
+  "functions": {
+    "api/python.py": {
+      "includeFiles": "python-dashboard/{app.py,data/**}",
+      "maxDuration": 30
+    }
+  }
 }

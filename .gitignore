@@ -23,3 +23,7 @@ training-institute-ui/.vscode/
 report/
 .vercel
 .env*
+
+# Python virtual environment
+.venv/
+__pycache__/

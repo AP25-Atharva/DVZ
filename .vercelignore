@@ -1,0 +1,6 @@
+python-dashboard/.venv
+training-institute-ui/node_modules
+training-institute-ui/dist
+training-institute-ui/.angular
+training-institute-api/target
+report
